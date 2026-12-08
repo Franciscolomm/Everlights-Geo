@@ -287,8 +287,8 @@
 
 @font-face{
     font-family:vcpb-plugin-icons;
-    src:url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.eot?f6ud62);
-    src:url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.eot?f6ud62#iefix) format('embedded-opentype'),url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.ttf?f6ud62) format('truetype'),url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.woff?f6ud62) format('woff'),url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.svg?f6ud62#vcpb-plugin-icons) format('svg');
+    src:url(../fonts/vcpb-plugin-icons.eot);
+    src:url(../fonts/vcpb-plugin-icons.eot#iefix) format('embedded-opentype'),url(../fonts/vcpb-plugin-icons.ttf) format('truetype'),url(../fonts/vcpb-plugin-icons.woff) format('woff'),url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.svg?f6ud62#vcpb-plugin-icons) format('svg');
     font-weight:400;
     font-style:normal
 }
@@ -1238,8 +1238,8 @@ body .wpb_gallery_slides ul li {
 
 @font-face {
     font-family: vc_grid_v1;
-    src: url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_grid/vc_grid_v1.eot?-9hbgac);
-    src: url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_grid/vc_grid_v1.eot?#iefix-9hbgac) format('embedded-opentype'), url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_grid/vc_grid_v1.woff?-9hbgac) format('woff'), url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_grid/vc_grid_v1.ttf?-9hbgac) format('truetype'), url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_grid/vc_grid_v1.svg?-9hbgac#vc_grid_v1) format('svg');
+    src: url(../fonts/vc_grid_v1.eot);
+    src: url(../fonts/vc_grid_v1.eot#iefix-9hbgac) format('embedded-opentype'), url(../fonts/vc_grid_v1.woff) format('woff'), url(../fonts/vc_grid_v1.ttf) format('truetype'), url(https://myeverlights.com/wp-content/plugins/js_composer_salient/assets/fonts/vc_grid/vc_grid_v1.svg?-9hbgac#vc_grid_v1) format('svg');
     font-weight: 400;
     font-style: normal
 }
@@ -1534,6 +1534,32 @@ body .wpb_gallery_slides ul li {
         -ms-transform: translate(0, 0);
         -o-transform: translate(0, 0);
         transform: translate(0, 0);
+        opacity: 1;
+        filter: alpha(opacity=100)
+    }
+}
+
+@-webkit-keyframes wpb_ltr {
+    0% {
+        -webkit-transform: translate(-10%, 0);
+        opacity: 0;
+        filter: alpha(opacity=0)
+    }
+    100% {
+        -webkit-transform: translate(0, 0);
+        opacity: 1;
+        filter: alpha(opacity=100)
+    }
+}
+
+@-moz-keyframes wpb_ltr {
+    0% {
+        -moz-transform: translate(-10%, 0);
+        opacity: 0;
+        filter: alpha(opacity=0)
+    }
+    100% {
+        -moz-transform: translate(0, 0);
         opacity: 1;
         filter: alpha(opacity=100)
     }

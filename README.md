@@ -12,6 +12,7 @@ everlights-geo-landing/
 │   ├── 01-....css
 │   ├── ...
 │   └── NN-geo-market.css   (siempre la última)
+├── fonts/              → fuentes del sitio (Gotham, íconos), para que se vean igual en cualquier servidor
 ├── js/                 → scripts que estaban dentro del HTML, numerados en orden
 │   ├── 01-....js
 │   ├── ...
@@ -24,7 +25,12 @@ everlights-geo-landing/
 - Las hojas muy grandes están partidas en `.part1`, `.part2`… en cortes seguros (entre reglas completas). Se cargan una tras otra.
 - Las librerías externas (jQuery, WooCommerce, Salient, HubSpot, GTM, Google Fonts) siguen cargándose desde su URL original;
   no se copiaron para no romper rutas internas ni el formulario.
-- Todas las rutas de imágenes, fuentes y enlaces apuntan a https://myeverlights.com, así que la carpeta funciona en cualquier servidor.
+- Las imágenes y enlaces apuntan a https://myeverlights.com; las fuentes están en fonts/.
+
+## Cambios respecto a la página original
+
+- Se quitó el menú superior (Lighting, Become a Dealer, Holidays, Locations, Resources, DIY Shop, Request a Quote),
+  el menú móvil, el buscador y la barra secundaria. Se conserva el logo de EverLights.
 
 ## Mercados
 
@@ -45,5 +51,5 @@ Si el visitante está a más de `MAX_DISTANCE_KM` (100 km) de todas las ciudades
 ## Probar
 
 Agrega `?market=reno` (o utah, denver, phoenix, socal, bayarea, vegas) a la URL.
-Abierto directo desde el disco (file://) algunas fuentes o íconos pueden no cargar por seguridad del navegador;
-en un servidor (o subido a myeverlights.com) se ve completo. Para probar en local: `npx serve everlights-geo-landing`.
+Abierto directo desde el disco (file://), Chrome bloquea las fuentes por seguridad y el texto sale en Times.
+Para verla completa, súbela a un servidor o prueba en local con: `npx serve everlights-geo-landing`.

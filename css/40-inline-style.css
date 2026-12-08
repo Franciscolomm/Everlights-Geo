@@ -1,5 +1,5 @@
 /* css/40-inline-style.css — orden 40 */
-@font-face{font-family:gotham-bold;font-style:normal;font-weight:400;font-display:fallback;src:url('https://myeverlights.com/wp-content/uploads/useanyfont/9065Gotham-bold.woff2') format('woff2');}
-@font-face{font-family:gotham-regular;font-style:normal;font-weight:400;font-display:fallback;src:url('https://myeverlights.com/wp-content/uploads/useanyfont/4282Gotham-regular.woff2') format('woff2');}
-@font-face{font-family:gotham-medium;font-style:normal;font-weight:400;font-display:fallback;src:url('https://myeverlights.com/wp-content/uploads/useanyfont/1217Gotham-medium.woff2') format('woff2');}
-@font-face{font-family:gotham-book;font-style:normal;font-weight:400;font-display:fallback;src:url('https://myeverlights.com/wp-content/uploads/useanyfont/4201Gotham-book.woff2') format('woff2');}
+@font-face{font-family:gotham-bold;font-style:normal;font-weight:400;font-display:fallback;src:url('../fonts/9065Gotham-bold.woff2') format('woff2');}
+@font-face{font-family:gotham-regular;font-style:normal;font-weight:400;font-display:fallback;src:url('../fonts/4282Gotham-regular.woff2') format('woff2');}
+@font-face{font-family:gotham-medium;font-style:normal;font-weight:400;font-display:fallback;src:url('../fonts/1217Gotham-medium.woff2') format('woff2');}
+@font-face{font-family:gotham-book;font-style:normal;font-weight:400;font-display:fallback;src:url('../fonts/4201Gotham-book.woff2') format('woff2');}
