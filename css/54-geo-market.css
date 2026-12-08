@@ -1,0 +1,4 @@
+/* Oculta el texto del hero mientras se decide el mercado (máx. REVEAL_MS en js/..-geo-market.js) */
+html.evl-geo-pending .evl-geo-hero h1,
+html.evl-geo-pending .evl-geo-hero h3,
+html.evl-geo-pending .evl-geo-hero p { visibility: hidden; }

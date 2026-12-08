@@ -1,0 +1,522 @@
+/* css/41-wp-custom.css — orden 41 */
+/* Change the font size on cart and checkout pages */
+
+.page-id-3052 * {
+  font-size: 16px; /* Adjust the font size as needed */
+}
+
+.page-id-3053 * {
+  font-size: 16px; /* Adjust the font size as needed */
+}
+
+/* Change store notice color to blue */
+
+.woocommerce-demo-store .demo_store
+{
+	background-color: #1d6dff;
+}
+
+/* Change Additional Information to black background, white text */
+.woocommerce-tabs #tab-additional_information th,
+.woocommerce-tabs #tab-additional_information td {
+    color: #fff !important;
+	  background-color: #000 !important;
+}
+
+/* Change swatch text to black */
+.cfvsw-swatch-inner {
+  color: black !important;
+}
+
+
+/* Adjust location of cart and price on mobile */
+@media(max-width:600px){
+	.sf-menu, .sf-menu * {margin: 25px -10px 0px 0px;}
+}
+
+/* Filter out B2B specific products  */
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Almond"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Cameo"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Classic Cream"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="English Wedgewood"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Everest"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Evergreen"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Harbor Grey"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Linen"],
+body.b2c-hide-swatches .cfvsw-swatches-option[data-slug="Montana Suede"] {
+    display: none !important;
+}
+
+.b2bking_custom_registration_field:not(#billing_state_field) {
+    padding: 6px 10px !important;
+    font-size: 14px !important;  
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.b2bking_custom_registration_field::placeholder {
+    color: #666666 !important;
+}
+
+#billing_state_field .select2-selection--single {
+    display: flex !important;
+    align-items: center !important;
+    padding: 0 12px !important;
+    box-sizing: border-box;
+}
+
+#billing_state_field .select2-selection__rendered {
+    line-height: 1.2 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin: 0 !important;
+}
+
+#billing_state_field .select2-selection__arrow {
+    align-self: center !important;
+}
+
+.woosb-alert.woosb-text {
+    background-color: #000;
+}
+
+.woocommerce-Price-amount bdi {
+    color: #fff;
+}
+
+.cfvsw-swatches-out-of-stock {
+  position: relative;
+  opacity: 0.4;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+#wc-wallet-transaction-details,
+#wc-wallet-transaction-details th,
+#wc-wallet-transaction-details td,
+#wc-wallet-transaction-details mark,
+#wc-wallet-transaction-details span,
+#wc-wallet-transaction-details bdi {
+  color: #000 !important;
+}
+
+/* Change text in tables to different. */
+.woocommerce table.shop_table,
+.woocommerce-page table.shop_table {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+.woocommerce table.shop_table th,
+.woocommerce table.shop_table td {
+    background-color: #000 !important;
+    color: #fff !important;
+    border-color: #444 !important;
+}
+.woocommerce table.shop_table a {
+    color: #fff !important;
+    text-decoration: underline;
+}
+.woocommerce table.shop_table tfoot th,
+.woocommerce table.shop_table tfoot td {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+/* Only affect cart + order summary tables (NOT checkout blocks) */
+.woocommerce-cart table.shop_table,
+.woocommerce-order table.shop_table,
+.woocommerce-account table.shop_table {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+/*  Remove ability to topup wallet */
+.woo-wallet-sidebar {
+    display: none !important;
+}
+
+/* Changes smart bundle word colouring to be white or blue when hovering. */
+
+.woosb-name a {
+  color: white;
+  text-decoration: none; 
+}
+.woosb-name a:hover {
+  color: #1d6dff;
+}
+
+/* Stops new image in smart bundle variation from being overriden. */
+
+.woosb-thumb-ori {
+  display: block !important;
+}
+.woosb-thumb-new {
+  display: none !important;
+}
+
+/* Hide bundle individual item prices. */
+
+.woosb-price {
+    display: none !important;
+}
+
+ 
+.wc-block-components-address-card__address-section--secondary {
+    color: #ffffff !important;
+}
+
+.wc-block-checkout__shipping-method-option-title {
+    color: #000000 !important;
+}
+.wc-block-checkout__shipping-method-option-icon {
+    fill: #000000 !important;
+}
+
+
+#wpcaptcha_captcha {
+    background-color: #fff !important;
+    color: #000 !important;
+    border: 1px solid #ccc !important;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+
+/* Dealer Signup */
+
+/* ====== PAGE LAYOUT ====== */
+.woocommerce form.woocommerce-form-register {
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ====== INPUT FIELDS ====== */
+.woocommerce form.woocommerce-form-register input,
+.woocommerce form.woocommerce-form-register select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fff;
+    color: #111;
+    transition: all 0.2s ease;
+}
+
+/* focus state */
+.woocommerce form.woocommerce-form-register input:focus,
+.woocommerce form.woocommerce-form-register select:focus {
+    border-color: #1d6dff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(29,109,255,0.15);
+}
+
+/* ====== LABELS ====== */
+.woocommerce form.woocommerce-form-register label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: block;
+    color: #333;
+}
+
+/* ====== FIELD SPACING ====== */
+.woocommerce-form-row {
+    margin-bottom: 14px;
+}
+
+/* ====== BUTTON ====== */
+.woocommerce form.woocommerce-form-register button {
+    width: 100%;
+    padding: 12px;
+    background: #1d6dff;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    transition: 0.2s;
+}
+
+.woocommerce form.woocommerce-form-register button:hover {
+    background: #1557d6;
+}
+
+/* ====== ROLE DROPDOWN CLEANUP ====== */
+.b2bking_registration_roles_dropdown_section {
+    margin-bottom: 18px;
+}
+
+/* Fix password eye overlay blocking input */
+.woocommerce form.woocommerce-form-register .password-input {
+    position: relative;
+}
+
+.woocommerce form.woocommerce-form-register .show-password-input {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* Ensure input doesn't sit under the icon */
+.woocommerce form.woocommerce-form-register input[type="password"] {
+    padding-right: 40px;
+}
+
+
+
+
+
+/*  BETTER SEARCH BAR */
+
+
+/* ===== Container ===== */
+.aws-container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* ===== Form becomes ONE clean pill ===== */
+.aws-search-form {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 999px;
+    border: 1px solid #e6e6e6;
+    overflow: hidden; /* key fix: removes "broken segmented look" */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    transition: all 0.25s ease;
+}
+
+/* Hover / focus state */
+.aws-search-form:focus-within {
+    border-color: #A1CFFF;
+    box-shadow: 0 10px 25px rgba(161, 207, 255, 0.35);
+}
+
+/* ===== Input ===== */
+.aws-search-field {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 14px 16px;
+    background: transparent;
+}
+
+/* Placeholder */
+.aws-search-field::placeholder {
+    color: #aaa;
+}
+
+/* ===== Remove label spacing issues ===== */
+.aws-search-label {
+    display: none;
+}
+
+/* ===== Clear button (fix alignment weirdness) ===== */
+.aws-search-clear {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+    opacity: 0.4;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.aws-search-clear:hover {
+    opacity: 1;
+}
+
+/* ===== Search button becomes integrated end cap ===== */
+.aws-search-btn {
+    background: #A1CFFF;
+    border: none;
+    height: 100%;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Button hover */
+.aws-search-btn:hover {
+    background: #8fc3ff;
+}
+
+/* Icon fix */
+.aws-search-btn svg {
+    fill: white;
+    width: 20px;
+    height: 20px;
+}
+
+/* ===== Loader positioning fix ===== */
+.aws-loader {
+    right: 70px;
+}
+
+
+/* Smart Center the images */
+
+
+/* ===== FORCE GRID ITEMS TO CENTER CONTENT ===== */
+ul.products {
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center; /* centers the whole row group */
+    gap: 24px;
+    padding: 0;
+}
+
+/* ===== EACH PRODUCT TILE ===== */
+ul.products li.product-category {
+    float: none !important;
+    width: auto !important;
+    text-align: center;
+}
+
+/* ===== MAKE LINK A FLEX CONTAINER ===== */
+ul.products li.product-category a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* THIS is what centers image + text */
+    justify-content: center;
+    text-align: center;
+}
+
+/* ===== IMAGE CENTERING + CLEAN LOOK ===== */
+ul.products li.product-category img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* ===== TITLE CENTERING ===== */
+.woocommerce-loop-category__title {
+    text-align: center;
+}
+
+
+
+
+/* Black text on white background in checkout and cart */
+
+
+/* ===== Inputs (still fix these) ===== */
+.wc-block-checkout .wc-block-components-text-input input,
+.wc-block-checkout .wc-block-components-text-input textarea,
+.wc-block-checkout .wc-blocks-components-select__select {
+    color: #000 !important;
+    background-color: #fff !important;
+}
+
+/* Labels */
+.wc-block-checkout .wc-block-components-text-input label,
+.wc-block-checkout .wc-blocks-components-select__label {
+    color: #000 !important;
+}
+
+/* Placeholder text */
+.wc-block-checkout input::placeholder,
+.wc-block-checkout textarea::placeholder {
+    color: #666 !important;
+}
+
+/* Address card main text stays readable */
+.wc-block-checkout .wc-block-components-address-card__address-section--primary {
+    color: #000 !important;
+}
+
+/* ❌ DO NOT override the secondary address line */
+.wc-block-checkout .wc-block-components-address-card__address-section--secondary {
+    color: inherit !important; /* keeps theme/gray styling */
+}
+
+
+/* ===== Order summary quantity fix ===== */
+.wc-block-components-order-summary-item__quantity span[aria-hidden="true"] {
+    color: #000 !important;
+}
+
+
+
+
+
+/* Remove white box around variation options */
+
+
+/* ===== Remove white box around variations ===== */
+.variations,
+.variation {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Remove container background from swatch area */
+.cfvsw-swatches-container,
+.cfvsw-hidden-select {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.variations .variation {
+    margin-bottom: 18px !important;
+}
+
+.variations .label {
+    margin-bottom: 6px !important;
+}
+
+.variations .value {
+    margin-top: 4px !important;
+}
+
+
+
+
+
+
+
+
+/* === ClickLights Sale (May 23 – Jun 7, 2026) — strikethrough visibility === */
+.price del {
+    font-size: 0.9em !important;
+    color: #c9c9c9 !important;
+    text-decoration: line-through !important;
+    text-decoration-thickness: 2px !important;
+    text-decoration-color: #ff5252 !important;
+    opacity: 1 !important;
+    margin-right: 8px;
+}
+.price del .amount,
+.price del bdi,
+.price del .woocommerce-Price-currencySymbol {
+    font-size: inherit !important;
+    color: inherit !important;
+}
+.price ins {
+    text-decoration: none !important;
+    font-weight: 600 !important;
+}
+.price ins .amount,
+.price ins bdi {
+    text-decoration: none !important;
+}
+/* === End ClickLights Sale CSS === */

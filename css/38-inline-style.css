@@ -1,0 +1,32 @@
+/* css/38-inline-style.css — orden 38 */
+.b2bking_myaccount_individual_offer_bottom_line_add button.b2bking_myaccount_individual_offer_bottom_line_button, #b2bking_myaccount_conversations_container_top button, button.b2bking_myaccount_start_conversation_button, .b2bking_myaccount_conversation_endpoint_button, button.b2bking_bulkorder_form_container_bottom_add_button, button.b2bking_subaccounts_container_top_button, button.b2bking_subaccounts_new_account_container_content_bottom_button, button.b2bking_subaccounts_edit_account_container_content_bottom_button, button#b2bking_purchase_list_new_button, button.b2bking_purchase_lists_view_list, button#b2bking_reimburse_amount_button, button#b2bking_redeem_amount_button, #b2bking_return_agent{
+				background: #3ab1e4;
+			}
+
+			.b2bking_has_color{
+				background: #3ab1e4!important;
+				background-color: #3ab1e4!important;
+			}
+			table.b2bking_tiered_price_table tbody td.b2bking_has_color{
+				background: #3ab1e4!important;
+				background-color: #3ab1e4!important;
+			}
+
+			.b2bking_myaccount_individual_offer_bottom_line_add button:hover.b2bking_myaccount_individual_offer_bottom_line_button, #b2bking_myaccount_conversations_container_top button:hover, button:hover.b2bking_myaccount_start_conversation_button, .b2bking_myaccount_conversation_endpoint_button, button:hover.b2bking_bulkorder_form_container_bottom_add_button, button:hover.b2bking_subaccounts_container_top_button, button:hover.b2bking_subaccounts_new_account_container_content_bottom_button, button:hover.b2bking_subaccounts_edit_account_container_content_bottom_button, button:hover#b2bking_purchase_list_new_button, button:hover.b2bking_purchase_lists_view_list, .b2bking_myaccount_conversation_endpoint_button:hover, button#b2bking_reimburse_amount_button:hover, #b2bking_return_agent:hover{
+				background: #0088c2;
+			}
+
+			table#b2bking_purchase_lists_table thead tr th {
+			    background: #353042;
+			    color: white;
+			}
+			.b2bking_purchase_lists_view_list {
+			    background: #b1b1b1 !important;
+			}
+			#b2bking_purchase_list_new_button {
+			    background: #353042 !important;
+			}
+			.b2bking_purchase_lists_view_list:hover, #b2bking_purchase_list_new_button:hover{
+				filter: brightness(85%);
+				filter: contrast(135%);
+			}

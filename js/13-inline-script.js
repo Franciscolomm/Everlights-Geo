@@ -1,0 +1,2 @@
+/* js/13-inline-script.js — orden 13 */
+(function(doc, tag, id){var js = doc.getElementsByTagName(tag)[0];if (doc.getElementById(id)) {return;}js = doc.createElement(tag); js.id = id;js.src = "https://ensignstreet.exactmatchmarketing.com/px.min.js";js.type = "text/javascript";doc.head.appendChild(js);js.onload = function() {pxfired();};}(document, 'script', 'px-grabber'));function pxfired() {PxGrabber.setOptions({Label: "832368|" + window.location.href,});PxGrabber.render();};

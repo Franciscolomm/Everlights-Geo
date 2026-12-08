@@ -1,0 +1,45 @@
+/* css/53-inline-style.css — orden 53 */
+#sticky-buy {
+            position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999;
+            display: flex; align-items: center; justify-content: flex-end; gap: 12px;
+            padding: 10px 16px; background: rgba(0,0,0,.5);
+        }
+        #sticky-buy, #sticky-buy * { color: #fff; }
+        .sticky-buy__title { font-weight: 700; font-size: 1.1em; }
+        .sticky-buy__right { display: flex; align-items: center; gap: 14px; }
+        .sticky-buy__price { font-size: 1.15em; font-weight: 700; white-space: nowrap; }
+        #sticky-buy-old { font-size: .8em; font-weight: 400; opacity: .7; margin-right: 4px; }
+        #sticky-buy-old:empty { display: none; }
+        #sticky-buy.is-simple #sticky-buy-length,
+        #sticky-buy.is-simple .sticky-buy__price { display: none; }
+
+        #sticky-buy .sticky-buy__cart { position: relative; display: inline-flex; align-items: center; padding: 6px; text-decoration: none; }
+        #sticky-buy .sticky-buy__cart svg { width: 26px; height: 26px; }
+        #sticky-buy .sticky-cart-count {
+            position: absolute; top: -4px; right: -6px;
+            min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px;
+            background: #1d6dff; font-size: 11px; line-height: 18px; font-weight: 700; text-align: center;
+        }
+        #sticky-buy .sticky-cart-count[data-count="0"] { display: none; }
+
+        #sticky-buy #sticky-buy-btn {
+            padding: 12px 28px; border: 0; border-radius: 4px; cursor: pointer;
+            font-weight: 700; background: #1d6dff;
+        }
+        #sticky-buy #sticky-buy-btn.is-busy { opacity: .7; cursor: wait; }
+        #sticky-buy-msg {
+            position: absolute; left: 50%; bottom: calc(100% + 8px);
+            transform: translateX(-50%) translateY(6px);
+            background: #d32f2f; padding: 8px 14px; border-radius: 4px;
+            font-weight: 600; white-space: nowrap;
+            opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s;
+        }
+        #sticky-buy-msg.is-on { opacity: 1; transform: translateX(-50%) translateY(0); }
+        @media (max-width: 480px) {
+            #sticky-buy-old { display: none; }
+            .sticky-buy__right { gap: 10px; }
+            #sticky-buy #sticky-buy-btn { padding: 12px 16px; }
+            .sticky-buy__title { font-size: .95em; }
+        }
+        body { padding-bottom: 70px; }
+        #to-top { bottom: 80px !important; }

@@ -1,0 +1,18 @@
+/* css/18-main-styles.css — orden 18 */
+.woocommerce div.product form.variations_form .fancy-select-wrap {
+				position: relative;
+			 }
+			 .woocommerce div.product form.variations_form .select2-container--open:not(.select2) {
+				top: 105%!important;
+				min-width: 150px;
+			 }
+html body[data-header-resize="1"] .container-wrap, 
+			html body[data-header-format="left-header"][data-header-resize="0"] .container-wrap, 
+			html body[data-header-resize="0"] .container-wrap, 
+			body[data-header-format="left-header"][data-header-resize="0"] .container-wrap { 
+				padding-top: 0; 
+			} 
+			.main-content > .row > #breadcrumbs.yoast { 
+				padding: 20px 0; 
+			}
+/*# sourceURL=main-styles-inline-css */

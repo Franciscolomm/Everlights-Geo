@@ -1,0 +1,45 @@
+/* css/01-cl-hide-bundle-child-prices.css — orden 01 */
+/* === Bundle CHILD rows (woosb-bundled): hide all price/badge UI === */
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-cart-item__prices,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-order-summary-item__individual-prices,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-product-price,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-product-price__regular,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-product-price__value,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-formatted-money-amount,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-product-badge,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-sale-badge,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-components-order-summary-item__total-price,
+	.wc-block-components-order-summary-item.woosb-bundled .wc-block-cart-item__total-price-and-sale-badge-wrapper,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-cart-item__prices,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-components-product-price,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-components-product-price__regular,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-components-product-price__value,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-components-formatted-money-amount,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-components-product-badge,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-components-sale-badge,
+	.wc-block-cart-items__row.woosb-bundled .wc-block-cart-item__total-price-and-sale-badge-wrapper,
+	.wc-block-mini-cart-items .woosb-bundled .wc-block-components-product-price,
+	.wc-block-mini-cart-items .woosb-bundled .wc-block-components-formatted-money-amount,
+	.wc-block-mini-cart-items .woosb-bundled .wc-block-components-product-badge {
+		display: none !important;
+		visibility: hidden !important;
+		height: 0 !important;
+		width: 0 !important;
+		overflow: hidden !important;
+		position: absolute !important;
+		clip: rect(0 0 0 0) !important;
+	}
+
+	/* === Bundle PARENT row: hide the duplicate unit price under the title === */
+	/* Keeps the line total on the right; only hides the small price under product name */
+	.wc-block-components-order-summary-item.woosb-bundles .wc-block-components-order-summary-item__individual-prices,
+	.wc-block-components-order-summary-item.woosb-bundles .wc-block-cart-item__prices,
+	.wc-block-cart-items__row.woosb-bundles .wc-block-cart-item__prices {
+		display: none !important;
+	}
+
+	/* === Defensive: hide any sale badges anywhere inside a bundled row === */
+	.woosb-bundled .wc-block-components-sale-badge,
+	.woosb-bundles .wc-block-components-sale-badge {
+		display: none !important;
+	}

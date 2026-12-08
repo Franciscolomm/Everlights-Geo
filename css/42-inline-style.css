@@ -1,0 +1,118 @@
+/* css/42-inline-style.css — orden 42 */
+.span_12.light .select2-container--default .select2-selection--single,.span_12.light input[type=date],.span_12.light input[type=email],.span_12.light input[type=password],.span_12.light input[type=search],.span_12.light input[type=tel],.span_12.light input[type=text],.span_12.light input[type=url],.span_12.light select,.span_12.light textarea,body[data-fancy-form-rcs="1"] .span_12.light .select2-container--default .select2-selection--single {
+    border: 1px solid #ced4da!important;
+    color: #000;
+    
+}
+.container-wrap input[type="text"]
+{
+   border: 1px solid #ced4da; 
+}
+input:focus {
+  background-color: yellow;
+}
+label {
+    color: #000;
+}
+.toggles--minimal-shadow .toggle {
+    padding: 0 40px;
+}
+div[data-style="minimal"] .toggle h3 a {
+                font-size: 24px!important;
+                line-height: 30px!important;
+               
+            }
+
+body .toggles--minimal-shadow .toggle > .toggle-title i:before,body .toggles--minimal-shadow .toggle > .toggle-title i:after {
+                background-color: #1d6dff !important;
+            }
+div[data-style="minimal"] .toggle {
+            border-bottom: 2px solid rgba(0,0,0,0.08) !important;
+}
+.light div[data-style="minimal"] .toggle>.toggle-title a {
+    color: #000;
+    font-size: 20px !important;
+}
+.light div[data-style="minimal"] .toggle>.toggle-title a:hover {
+    color: #000;
+    font-size: 20px !important;
+    text-decoration: none;
+}
+.light div[data-style="minimal"] .toggle>.toggle-title i {
+    border-color: #1d6dff;
+}
+.light div[data-style="minimal"] .toggle>.toggle-title i:after, .light div[data-style="minimal"] .toggle>.toggle-title i:before {
+    color:#1d6dff;
+}
+
+div[data-style="minimal"] .toggle > .toggle-title i:before {
+    color: #000 !important;
+}
+div[data-style="minimal"] .toggle.accent-color:hover i {
+    color: #1d6dff !important;
+}
+div[data-style="minimal"] .toggle.accent-color.open 
+{
+    color: #1d6dff;
+}
+#header-secondary-outer, #header-outer #header-secondary-outer {
+    display: none;
+}
+@media (max-width: 1000px) {
+  .call-us-text {
+    display: none !important;
+  }
+}
+@media (min-width: 1000px) {
+  .call-us-mobile {
+    display: none !important;
+  }
+}
+#header-outer .col {
+  flex: none !important;
+  flex-grow: 0 !important;
+  flex-basis: auto !important;
+  max-width: none !important;
+  width: auto !important;
+}
+@media (max-width: 1500px) {
+    #header-outer span {
+        font-size: 16px;
+    }
+}
+li::marker {
+  color: red;
+}
+li:nth-child(1)::marker {
+  color: #1E6DFF;
+}
+
+li:nth-child(2)::marker {
+  color: #7CB933;
+}
+
+li:nth-child(3)::marker {
+  color: #FFBC21;
+}
+
+li:nth-child(4)::marker {
+  color: #Ff8329;
+}
+li:nth-child(5)::marker {
+  color: #Ff0000;
+}
+li:nth-child(6)::marker {
+  color: #Ff3399;
+}
+li:nth-child(7)::marker {
+  color: #AF00EA;
+}
+li:nth-child(8)::marker {
+  color: #33CC99;
+}
+
+@media (max-width: 1000px) {
+  .stats {
+    font-size: 36px !important;
+  }
+}
